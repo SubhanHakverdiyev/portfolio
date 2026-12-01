@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhan Hagverdiyev – Senior Data Engineer</title>
+<meta name="description" content="Professional portfolio of Subhan Hagverdiyev, Senior Data Engineer in Budapest: background, current work, projects and future plans.">
+<style>
+  :root {
+    --bg: #fbfaf7; --text: #1c1b19; --muted: #5f5b53; --line: #e4e0d6; --accent: #0b5c6b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141615; --text: #e9e6df; --muted: #a39e93; --line: #2b2e2c; --accent: #6cc4d4; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 72px 24px 48px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  h1 { font: 600 clamp(2.2rem, 6vw, 3.4rem)/1.1 Georgia, "Times New Roman", serif; margin: 0 0 12px; letter-spacing: -0.01em; }
+  .role { font-size: 1.15rem; margin: 0; }
+  .sub { color: var(--muted); margin: 4px 0 20px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 22px; list-style: none; padding: 0; margin: 0; }
+  section {
+    display: grid; grid-template-columns: 170px 1fr; gap: 24px;
+    border-top: 1px solid var(--line); margin-top: 44px; padding-top: 28px;
+  }
+  h2 { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 5px 0 0; }
+  section p { margin: 0 0 14px; }
+  .item { margin-bottom: 26px; }
+  .item:last-child, section p:last-child { margin-bottom: 0; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; }
+  h3 { font-size: 1.05rem; margin: 0; }
+  .date { color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+  .item p { margin: 6px 0 0; }
+  .stack { color: var(--muted); font-size: 0.92rem; }
+  ul.plain { margin: 0; padding-left: 1.1em; }
+  ul.plain li { margin-bottom: 6px; }
+  dl { margin: 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0 0 12px; color: var(--muted); }
+  footer { color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line); margin-top: 44px; padding-top: 20px; }
+  @media (max-width: 680px) {
+    main { padding-top: 44px; }
+    section { grid-template-columns: 1fr; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Subhan Hagverdiyev</h1>
+    <p class="role">Senior Data Engineer · Budapest, Hungary</p>
+    <p class="sub">Creator of OptimizeQL · Author of the Dataheimer newsletter</p>
+    <ul class="links">
+      <li><a href="mailto:subhan.hakverdiyev@gmail.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/subhanhagverdiyev">LinkedIn</a></li>
+      <li><a href="https://github.com/SubhanHakverdiyev">GitHub</a></li>
+      <li><a href="https://optimizeql.com">OptimizeQL</a></li>
+      <li><a href="https://dataheimer.substack.com">Dataheimer</a></li>
+    </ul>
+  </header>
+
+  <section aria-labelledby="about">
+    <h2 id="about">About me</h2>
+    <div>
+      <p>I am a senior data engineer based in Budapest with about seven years of experience building software and data platforms. I started my career in 2019 as a software engineer at Publicis Sapient, where I built Java services and Apache NiFi data flows for financial transaction data. After that I worked at ExxonMobil and Cloudera, where I built backend services, including a storage usage-tracking microservice that works across AWS, Azure and Google Cloud. At Mastercard I moved fully into data engineering and built a near-real-time fraud detection pipeline that processes millions of payment transactions every day. I hold a BSc in Computer Science Engineering from the Budapest University of Technology and Economics, and I am a Stipendium Hungaricum scholar.</p>
+      <p>Today I work at EPAM as a Senior Data Engineer on a cloud payments data platform built on Databricks and Azure. My work there focuses on near-real-time ingestion, data quality and reliability, and I led the design that cut data freshness for merchants from next-day to under 15 minutes. Alongside my job, I am studying for an MSc in Computer Science with an AI specialization at Eötvös Loránd University (ELTE). As part of my studies, I worked as a part-time graduate research assistant at the ELTE AI Research Lab on vision-language models and retrieval-augmented generation. Outside of work, I built OptimizeQL, an open-source tool that runs a real PostgreSQL engine in the browser to analyse and optimise SQL queries. I also write Dataheimer, a newsletter about data engineering internals with more than 1,800 readers.</p>
+      <p>In the short term, my plan is to finish my master's thesis and complete my degree. Professionally, I want to grow into a data and cloud architect role, where I own the design of large data platforms from end to end. In the long term, I want to combine my data infrastructure experience with my AI studies to build reliable platforms for machine learning and LLM applications, and to keep sharing what I learn through writing and mentoring.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <div>
+      <div class="item">
+        <div class="head"><h3>Senior Data Engineer, Data Infrastructure · EPAM</h3><span class="date">Jan 2025 – Present</span></div>
+        <p>Designed and delivered a cloud-native payments data platform: card authorization, settlement and funding data flows into a Databricks lakehouse (Data Vault 2.0) and Azure SQL for merchant-facing analytics. Led the near-real-time ingestion architecture (next-day to under 15 minutes), rebuilt an unreliable Spark write layer handling 1M records a day, and designed the data-quality framework used by all ingestion pipelines.</p>
+        <p class="stack">Scala, PySpark, Python, Databricks, Azure, AWS, Snowflake, Kafka, Airflow, Terraform</p>
+      </div>
+      <div class="item">
+        <div class="head"><h3>Graduate Research Assistant · ELTE AI Research Lab</h3><span class="date">Oct 2025 – May 2026</span></div>
+        <p>Part-time research on multimodal vision-language models for image captioning and visual question answering in low-resource settings. Built retrieval-augmented generation pipelines that improved LLM factual accuracy by 30% over the non-retrieval baseline, and mentored undergraduate projects.</p>
+        <p class="stack">PyTorch, HuggingFace Transformers, Ray, Pinecone, Weights &amp; Biases</p>
+      </div>
+      <div class="item">
+        <div class="head"><h3>Senior Data Engineer · Mastercard</h3><span class="date">May 2023 – Nov 2024</span></div>
+        <p>Built a near-real-time fraud detection pipeline on Spark Structured Streaming and Databricks, cutting end-to-end latency from 60s to about 20s. Reduced AWS EMR costs by 50% by migrating to Graviton instances, and led a zero-downtime Clojure-to-Scala migration across two teams.</p>
+        <p class="stack">Scala, Python, Apache Spark, AWS (EMR, Kinesis, Glue), Databricks, Kubernetes, Terraform</p>
+      </div>
+      <div class="item">
+        <div class="head"><h3>Software Engineer · Cloudera</h3><span class="date">Feb 2022 – Feb 2023</span></div>
+        <p>Built a cloud storage usage-tracking microservice for the CDP One SaaS platform from scratch, covering AWS S3, Azure Blob and Google Cloud Storage behind one API. Added a caching layer that doubled component performance and cut storage costs by 35%.</p>
+        <p class="stack">Java, Spring Boot, PostgreSQL, AWS, GCP, Docker, Linux</p>
+      </div>
+      <div class="item">
+        <div class="head"><h3>Software Engineer · ExxonMobil</h3><span class="date">Jan 2021 – Nov 2021</span></div>
+        <p>Created a file upload management system that saved business users 8 hours a week, upgraded TLS across enterprise systems, and introduced structured logging that made debugging roughly 3x faster.</p>
+        <p class="stack">C#, .NET, ASP.NET, Java, SQL, MuleSoft</p>
+      </div>
+      <div class="item">
+        <div class="head"><h3>Software Engineer · Publicis Sapient</h3><span class="date">Jan 2019 – Sep 2020</span></div>
+        <p>Built Apache NiFi data flows and Java Spring REST APIs that ingested financial transaction data from hotel systems and SAP, with reconciliation and a self-service endpoint for replaying failed feeds.</p>
+        <p class="stack">Java, Spring Boot, Apache NiFi, SQL, Oracle</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects &amp; writing</h2>
+    <div>
+      <div class="item">
+        <h3><a href="https://optimizeql.com">OptimizeQL</a></h3>
+        <p>An open-source SQL query optimization tool that runs a real PostgreSQL engine entirely in the browser (PGlite/WebAssembly, Next.js). It analyses actual execution plans, simulates indexes before you create them, and suggests query rewrites.</p>
+      </div>
+      <div class="item">
+        <h3><a href="https://dataheimer.substack.com">Dataheimer</a></h3>
+        <p>A technical newsletter on data engineering internals: stream-processing watermarks, database index structures, probabilistic algorithms and RAG pipelines. More than 1,800 readers across Substack and LinkedIn.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <dl>
+      <dt>MSc Computer Science, AI specialization</dt>
+      <dd>Eötvös Loránd University (ELTE), Budapest · in progress</dd>
+      <dt>BSc Computer Science Engineering</dt>
+      <dd>Budapest University of Technology and Economics · GPA 4.46/5</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="awards">
+    <h2 id="awards">Awards &amp; volunteering</h2>
+    <ul class="plain">
+      <li>ICPC semifinalist, ranked 6th of 50 teams in the Azerbaijan final</li>
+      <li>Stipendium Hungaricum scholar</li>
+      <li>Bertelsmann Technology Scholarship: Intro to Machine Learning with TensorFlow</li>
+      <li>Mentor at Google Developer Student Clubs, teaching Android development in Kotlin</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <dt>Languages</dt>
+      <dd>Scala, Python, Java, SQL, C#, Bash</dd>
+      <dt>Data</dt>
+      <dd>Apache Spark, Databricks, Delta Lake, Snowflake, Kafka, Airflow, PostgreSQL</dd>
+      <dt>Cloud &amp; infrastructure</dt>
+      <dd>AWS, Azure, Terraform, Kubernetes, Docker, ArgoCD</dd>
+      <dt>AI</dt>
+      <dd>PyTorch, HuggingFace Transformers, retrieval-augmented generation</dd>
+    </dl>
+  </section>
+
+  <footer>Last updated December 2026</footer>
+</main>
+</body>
+</html>
